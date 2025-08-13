@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tic Tac Toe - 2 Lojtarë</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <header class="top">
+        <h1>Tic Tac Toe</h1>
+        <button id="openSettings" class="btn">Cilësimet</button>
+      </header>
+
+      <section class="scoreboard">
+        <div class="score">
+          <div class="label">X: <span id="nameX">Lojtari 1</span></div>
+          <div class="value" id="scoreX">0</div>
+        </div>
+        <div class="score">
+          <div class="label">O: <span id="nameO">Lojtari 2</span></div>
+          <div class="value" id="scoreO">0</div>
+        </div>
+        <div class="score">
+          <div class="label">Barazime</div>
+          <div class="value" id="scoreD">0</div>
+        </div>
+      </section>
+
+      <div id="statusText" class="status">Rradha: X</div>
+
+      <main class="board" aria-label="Fusha e lojës">
+        <button class="cell" data-index="0"></button>
+        <button class="cell" data-index="1"></button>
+        <button class="cell" data-index="2"></button>
+        <button class="cell" data-index="3"></button>
+        <button class="cell" data-index="4"></button>
+        <button class="cell" data-index="5"></button>
+        <button class="cell" data-index="6"></button>
+        <button class="cell" data-index="7"></button>
+        <button class="cell" data-index="8"></button>
+      </main>
+
+      <div class="controls">
+        <button id="btnUndo" class="btn">Kthe prapa</button>
+        <button id="btnRestart" class="btn primary">Nis rreth të ri</button>
+        <button id="btnResetScores" class="btn danger">Rivendos rezultatet</button>
+      </div>
+    </div>
+
+    <div id="settings" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <h2>Cilësimet</h2>
+        <form id="formSettings">
+          <div class="row">
+            <label for="player1">Emri i Lojtarit 1</label>
+            <input id="player1" type="text" placeholder="Lojtari 1" maxlength="20" />
+          </div>
+          <div class="row">
+            <label for="player2">Emri i Lojtarit 2</label>
+            <input id="player2" type="text" placeholder="Lojtari 2" maxlength="20" />
+          </div>
+          <div class="row">
+            <div class="row-title">Shenja e Lojtarit 1</div>
+            <label><input type="radio" name="p1mark" value="X" checked /> X</label>
+            <label><input type="radio" name="p1mark" value="O" /> O</label>
+          </div>
+          <div class="row">
+            <div class="row-title">Kush fillon</div>
+            <label><input type="radio" name="start" value="X" checked /> X</label>
+            <label><input type="radio" name="start" value="O" /> O</label>
+            <label><input type="radio" name="start" value="alternate" /> Alterno</label>
+          </div>
+          <div class="row">
+            <label for="theme">Tema</label>
+            <select id="theme">
+              <option value="light" selected>E çelët</option>
+              <option value="dark">E errët</option>
+            </select>
+          </div>
+          <div class="actions">
+            <button type="button" id="saveSettings" class="btn primary">Ruaj</button>
+            <button type="button" id="closeSettings" class="btn">Mbyll</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html> 
